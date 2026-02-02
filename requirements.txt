@@ -1,0 +1,9 @@
+
+pandas
+numpy
+pyyaml
+matplotlib
+seaborn
+sqlalchemy
+pymysql
+streamlit
